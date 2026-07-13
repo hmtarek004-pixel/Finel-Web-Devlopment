@@ -1,0 +1,386 @@
+*body{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    background-color: aqua;
+    margin: 0px;
+    padding: 0px;
+}
+*.navbar{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+.navbar{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #f8f9fb;
+    width: 100%;
+    overflow: hidden;
+}
+
+
+.logo{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+.menu{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    font-size: 14px;
+    color: #555;
+    max-width: 600px;
+    margin: auto;
+}
+    .hbr:hover{
+        background-color: yellowgreen
+    }
+
+
+.menu li{
+    cursor: pointer;
+    
+}
+
+
+.btn{
+    background-color: #2563eb;
+    color: white;
+    padding: 5px 40px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: yellowgreen;
+}
+*.hero{
+    background-image: url('B14-A01-DevConf-2026/assets/banner.jpg'); /* তোমার image */
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+    .hero-content
+    {position: relative;
+        bottom: 30px;
+
+    }
+.cap{
+        position: absolute;
+        bottom: 30%;
+    background-color: #2563eb;
+    color: white;
+    padding: 5px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;}
+    .cap:hover {
+    background-color: yellowgreen;}
+
+
+.hero-content{
+    position: absolute;
+    top: 20%;
+    text-align: center;
+    color: white;
+    
+}
+.hero-content p{
+    width: 100%;
+    overflow: hidden;
+}
+
+
+
+.speakers {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.speakers h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+
+.speaker-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    gap: 10px;
+    
+}
+
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    border: 1px solid;
+    border-radius: 10pxs;
+    border-color: wheat;
+   
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    
+}
+
+.card h3 {
+    margin: 10px;
+}
+
+.card p {
+    margin: 0 10px 15px;
+    color: gray;
+}
+.ai{
+    font-size: 12px;
+    color: blue;
+    font-weight: 600;
+}
+
+
+.pricing {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f9fafb;
+}
+
+.pricing h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: gray;
+    margin-bottom: 40px;
+}
+
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+.price-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 25px;
+    width: 300px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+.price-card.pro {
+    background: #0f172a;
+    color: white;
+    border: none;
+}
+
+.plan {
+    font-size: 12px;
+    font-weight: bold;
+    color: gray;
+}
+
+.price-card.pro .plan {
+    color: #93c5fd;
+}
+
+.price-card h3 {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.per {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: gray;
+}
+
+.price-card.pro .per {
+    color: #cbd5e1;
+}
+
+
+.price-card ul {
+    list-style: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.price-card ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+
+.btn-primary {
+    width: 100%;
+    padding: 10px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-outline {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-outline.dark {
+    border: 1px solid #333;
+    color: #333;
+}
+.btn-outline.dark:hover{
+background-color: greenyellow;
+}
+.btn-outline:hover{
+    background-color:greenyellow ;
+}
+.btn-primary:hover{
+background-color: greenyellow;
+}
+
+
+
+
+
+
+
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+.footer {
+  background:gray;
+  color: #fff;
+  padding: 40px 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-box {
+  width: 23%;
+}
+
+.footer-box h2 {
+  margin-bottom: 10px;
+}
+
+.footer-box p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.social {
+  margin-top: 10px;
+}
+
+.social a {
+  display: inline-block;
+  margin-right: 10px;
+  border: 1px solid #fff;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.social img {
+  width: 20px;
+  height: 20px;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.app-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: blue;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  margin-top: 20px;
+  padding-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.bottom-links a {
+  color: #fff;
+  margin-left: 10px;
+  text-decoration: none;
+}
+.app-btn:hover{
+    background-color: greenyellow;
+}
