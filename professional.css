@@ -1,6 +1,10 @@
-*body{
+#tarek{
+    max-width: 1200px;
+      width: 100%;
     margin: 0px;
-    padding: 0px;
+    padding-left: 80px;
+    padding-right: 0px;
+   
 }
 .header{
     background-color: aqua;
@@ -38,7 +42,9 @@
     list-style: none;
     font-size: 14px;
     color: #555;
-    max-width: 600px;
+    
+
+    width: 100%;
     margin: auto;
 }
     .hbr:hover{
@@ -48,6 +54,7 @@
 
 .menu li{
     cursor: pointer;
+
     
 }
 
@@ -75,6 +82,9 @@
     justify-content: center;
     align-items: flex-end;
 }
+.mithun{
+        width: 40px 40px;  
+}s
     .hero-content
     {position: relative;
         bottom: 30px;
@@ -98,9 +108,8 @@
     position: absolute;
     top: 20%;
     text-align: center;
-    color: white;
+    color: white;}
     
-}
 .hero-content p{
     width: 100%;
     overflow: hidden;
@@ -302,7 +311,7 @@ font-family:'Poppins',sans-serif;
 .footer {
   background:gray;
   color: #fff;
-  padding: 40px 0;
+  padding: 40px 40px;
 }
 
 .container {
